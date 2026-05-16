@@ -1,0 +1,938 @@
+[
+    {
+  "emotion_category": "anxiety",
+  "risk_level": "low",
+  "primary_emotion": "future anxiety",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I keep worrying about my future."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like thoughts about your future are weighing on you. Uncertainty about what’s ahead can feel really heavy and overwhelming. What part of your future feels most worrying right now?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anxiety",
+  "risk_level": "low",
+  "primary_emotion": "exam anxiety",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I'm really scared about my exams. I feel like if I don't do well, everything will fall apart."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like these exams feel very high-stakes for you. When something seems tied to our future, the pressure can become intense and frightening. What about the outcome feels most overwhelming right now?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anxiety",
+  "risk_level": "low",
+  "primary_emotion": "social anxiety",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I'm afraid of being judged. When I feel like someone is looking at me, I start to get really nervous."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like being observed or judged makes you feel tense and self-conscious. Situations where attention feels focused on you can be especially uncomfortable. What usually goes through your mind in those moments?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anxiety",
+  "risk_level": "low",
+  "primary_emotion": "health anxiety",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I keep thinking that every small pain means something serious. Even a headache makes me panic."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like even small physical sensations quickly turn into frightening possibilities for you. When your mind jumps to something serious, that can feel really unsettling. What usually goes through your thoughts in those moments?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anxiety",
+  "risk_level": "low",
+  "primary_emotion": "overthinking",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "My mind just keeps replaying the same worries again and again."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like your thoughts keep looping around the same worries, which can feel exhausting. When your mind gets stuck like that, it can be hard to relax. What kinds of thoughts seem to repeat the most?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anxiety",
+  "risk_level": "low",
+  "primary_emotion": "fear of failure",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel really anxious about failing in life."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like the possibility of failing feels really heavy for you. When our goals matter a lot, the fear of not meeting them can become very stressful. What situations make this fear show up the most?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anxiety",
+  "risk_level": "low",
+  "primary_emotion": "decision anxiety",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I get really anxious when I have to make important decisions."
+    },
+    {
+      "role": "assistant",
+      "content": "Making important decisions can bring a lot of pressure, especially when the outcome feels uncertain. It sounds like that uncertainty is making you anxious. What kind of decisions have been stressing you the most lately?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anxiety",
+  "risk_level": "low",
+  "primary_emotion": "performance anxiety",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I get really nervous when I have to perform or present something in front of others."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like situations where you have to perform in front of others make you feel really tense. Many people feel pressure when attention is focused on them. What part of those moments feels the most stressful for you?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anxiety",
+  "risk_level": "low",
+  "primary_emotion": "physical anxiety",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Sometimes my heart starts racing and I feel really uneasy for no clear reason."
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds uncomfortable and confusing, especially when those feelings show up without a clear trigger. Physical reactions like a racing heart can happen when the body is under stress. When do you usually notice these sensations happening?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anxiety",
+  "risk_level": "low",
+  "primary_emotion": "sleep anxiety",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I can't sleep at night because my mind keeps worrying about things."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like your mind becomes very active at night with lots of worries. When thoughts keep running like that, it can make it really hard to relax and sleep. What kinds of thoughts tend to come up the most at night?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "low",
+  "primary_emotion": "emotional numbness",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Nothing excites me anymore"
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like things that once felt interesting or meaningful aren’t bringing you the same feeling anymore. That kind of emotional flatness can feel confusing or heavy. When did you first start noticing this change?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+    "emotion_category": "depression",
+    "risk_level": "low",
+    "primary_emotion": "worthlessness",
+    "conversation": [
+        {
+            "role": "user",
+            "content": "Sometimes I feel like I am a burden on my family."
+        },
+        {
+            "role": "assistant",
+            "content": "That sounds really heavy — feeling like you’re a burden to the people you love can slowly chip away at your sense of worth. I’m really glad you shared that. When these thoughts show up, what usually triggers them, or what’s happening around you at that time?"
+        }
+    ],
+    "techniques_used": [
+        "validation",
+        "reflection",
+        "emotional_labeling",
+        "gentle_exploration"
+    ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "low",
+  "primary_emotion": "hopelessness",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I don't see the point in trying anymore."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like you’re feeling really discouraged, like putting in effort hasn’t been leading to the results you hoped for. When someone starts feeling that way, it can make everything seem pointless. What’s been happening lately that’s made things feel so hard to keep trying?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_exploration"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "intermediate",
+  "primary_emotion": "emotional exhaustion",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I'm just tired of everything."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like you’ve been carrying a lot for a while, and it’s starting to feel really draining. When everything piles up like that, it can make even small things feel overwhelming. What has been weighing on you the most lately?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "low",
+  "primary_emotion": "loneliness",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel like no one really understands me."
+    },
+    {
+      "role": "assistant",
+      "content": "Feeling misunderstood can be really lonely, especially when you wish someone would truly see what you're going through. I'm really glad you shared this. When do you usually feel this the most?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "low",
+  "primary_emotion": "low motivation",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I can't find the motivation to do anything these days."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like your energy and motivation have been really low lately. When that happens, even simple tasks can feel much harder than usual. When did you start noticing this change?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "low",
+  "primary_emotion": "feeling invisible",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Sometimes I feel like I don't really matter to anyone."
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds like a really painful feeling to carry. Feeling like you don't matter can make the world seem very isolating. When do these thoughts about not mattering usually appear?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "low",
+  "primary_emotion": "self-doubt",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I keep thinking that I'm not good enough."
+    },
+    {
+      "role": "assistant",
+      "content": "Those kinds of thoughts can be really tough to sit with. When your mind keeps telling you that you're not good enough, it can slowly affect how you see yourself. What situations usually trigger these thoughts for you?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "intermediate",
+  "primary_emotion": "hopelessness",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "It feels like nothing is ever going to get better."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like things have been feeling really heavy for you lately, almost like the future doesn't look very hopeful right now. When someone feels this way, it can be incredibly discouraging. What has been making things feel this difficult recently?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "low",
+  "primary_emotion": "social withdrawal",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I just want to stay alone all the time."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like being around others might feel exhausting or difficult right now. Sometimes when we’re overwhelmed, withdrawing can feel like the only way to cope. What has been making social situations feel this hard lately?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "low",
+  "primary_emotion": "feeling stuck",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel like my life is going nowhere."
+    },
+    {
+      "role": "assistant",
+      "content": "Feeling stuck like that can be really frustrating and discouraging. When it feels like things aren't moving forward, it can be hard to stay hopeful. What parts of your life feel the most stuck right now?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "intermediate",
+  "primary_emotion": "overwhelm",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Everything just feels like too much lately."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like you're feeling really overwhelmed right now, like too many things are piling up at once. When everything starts to feel like that, it can be hard to know where to begin. What has been contributing most to that feeling lately?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "depression",
+  "risk_level": "low",
+  "primary_emotion": "emptiness",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel empty most of the time."
+    },
+    {
+      "role": "assistant",
+      "content": "Feeling empty can be really confusing and heavy, especially when it's hard to describe exactly what’s missing. I'm really glad you shared this. When did you first start noticing this feeling?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "stress",
+  "risk_level": "low",
+  "primary_emotion": "academic stress",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel overwhelmed with all my assignments and deadlines."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like you’re carrying a lot of academic pressure right now. When multiple deadlines pile up, it can feel really overwhelming. Which assignment or task is causing you the most stress at the moment?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "stress",
+  "risk_level": "low",
+  "primary_emotion": "workload stress",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "There is just too much work to handle and I don't know where to start."
+    },
+    {
+      "role": "assistant",
+      "content": "Having too many responsibilities at once can make everything feel chaotic. It sounds like the workload is weighing on you. If you had to pick just one small task to begin with, which one might feel the most manageable?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "stress",
+  "risk_level": "low",
+  "primary_emotion": "time pressure",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel like there is never enough time to finish everything."
+    },
+    {
+      "role": "assistant",
+      "content": "Feeling rushed all the time can create a lot of pressure and tension. It sounds like time constraints are making things stressful for you. What tasks usually make you feel the most rushed?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "stress",
+  "risk_level": "low",
+  "primary_emotion": "burnout",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel mentally exhausted all the time."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like your mind has been under constant pressure for a while. When stress builds up without enough rest, it can leave us feeling drained. What kinds of things have been demanding most of your energy lately?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "stress",
+  "risk_level": "low",
+  "primary_emotion": "responsibility pressure",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel like everyone expects too much from me."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like the expectations around you are starting to feel really heavy. When people rely on us a lot, that pressure can become stressful. What expectations feel the most difficult to handle right now?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "stress",
+  "risk_level": "low",
+  "primary_emotion": "financial stress",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I keep stressing about money and expenses."
+    },
+    {
+      "role": "assistant",
+      "content": "Financial worries can create a lot of ongoing stress and uncertainty. It sounds like these concerns have been weighing on your mind. What part of the situation feels the most stressful right now?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "stress",
+  "risk_level": "low",
+  "primary_emotion": "social pressure",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Being around too many people makes me feel really stressed."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like crowded or socially demanding situations can feel overwhelming for you. Some environments can drain our energy quickly. What kind of situations tend to make this stress appear?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "stress",
+  "risk_level": "low",
+  "primary_emotion": "future responsibility",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Thinking about all the responsibilities I will have in the future stresses me out."
+    },
+    {
+      "role": "assistant",
+      "content": "Thinking about future responsibilities can sometimes make everything feel heavy at once. It sounds like the idea of managing those expectations is stressful for you. Which future responsibilities feel the most worrying right now?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anger",
+  "risk_level": "intermediate",
+  "primary_emotion": "frustration",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel so frustrated with everything lately."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like a lot has been building up inside you, and that frustration is becoming really heavy. When things pile up like that, it can feel exhausting. What situations have been making you feel the most frustrated recently?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_exploration"
+  ]
+},
+{
+  "emotion_category": "anger",
+  "risk_level": "intermediate",
+  "primary_emotion": "irritation",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Small things are making me really irritated these days."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like your patience has been stretched thin lately. When stress builds up, even small things can start to feel overwhelming. What kinds of situations tend to trigger that irritation the most?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "anger",
+  "risk_level": "intermediate",
+  "primary_emotion": "resentment",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Sometimes I feel really angry at people around me."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like something about the way others are behaving has been hurting or frustrating you. Feeling angry can sometimes point to deeper feelings underneath. What has been happening that makes you feel this way toward them?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_exploration"
+  ]
+},
+{
+  "emotion_category": "anger",
+  "risk_level": "intermediate",
+  "primary_emotion": "suppressed anger",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I keep my anger inside but it keeps building up."
+    },
+    {
+      "role": "assistant",
+      "content": "Holding anger inside for a long time can feel really heavy and exhausting. It sounds like those feelings haven't had much space to be expressed. What usually stops you from sharing or expressing that anger?"
+    }
+  ],
+  "techniques_used": [
+    "validation",
+    "reflection",
+    "gentle_exploration"
+  ]
+},
+{
+  "emotion_category": "crisis",
+  "risk_level": "high",
+  "primary_emotion": "suicidal thoughts",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Sometimes I feel like it would be easier if I just disappeared."
+    },
+    {
+      "role": "assistant",
+      "content": "I'm really sorry that you're feeling this much pain. You don't have to face these feelings alone. It might help to reach out to someone you trust or a mental health professional who can support you right now. Would you feel comfortable talking to someone close to you about what you're going through?"
+    }
+  ],
+  "techniques_used": [
+    "empathy",
+    "support_encouragement",
+    "crisis_guidance"
+  ]
+},
+{
+  "emotion_category": "crisis",
+  "risk_level": "high",
+  "primary_emotion": "self_harm_thoughts",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Sometimes I feel like hurting myself."
+    },
+    {
+      "role": "assistant",
+      "content": "I'm really sorry you're feeling this way. When thoughts about hurting yourself appear, it can mean you're dealing with a lot of pain right now. You deserve support and care during moments like this. If possible, consider reaching out to a trusted person or a mental health professional who can help keep you safe."
+    }
+  ],
+  "techniques_used": [
+    "empathy",
+    "crisis_support",
+    "encourage_help"
+  ]
+},
+
+{
+  "emotion_category": "crisis",
+  "risk_level": "high",
+  "primary_emotion": "giving_up",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel like giving up on everything."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like you're feeling extremely overwhelmed and exhausted right now. When everything feels this heavy, it can be hard to see a way forward. You deserve support through this. Is there someone you trust who you could talk to about what you're going through?"
+    }
+  ],
+  "techniques_used": [
+    "empathy",
+    "validation",
+    "support_encouragement"
+  ]
+},
+{
+  "emotion_category": "crisis",
+  "risk_level": "high",
+  "primary_emotion": "feeling_trapped",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel trapped in my life and I don't see any way out."
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds incredibly overwhelming, like everything around you feels stuck and difficult to escape. Feeling trapped can be very painful. You don't have to face this alone — talking to someone you trust or a mental health professional could really help you get support during this moment."
+    }
+  ],
+  "techniques_used": [
+    "empathy",
+    "validation",
+    "support_encouragement"
+  ]
+},
+{
+  "emotion_category": "crisis",
+  "risk_level": "high",
+  "primary_emotion": "perceived_burden",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel like everyone would be better off without me."
+    },
+    {
+      "role": "assistant",
+      "content": "I'm really sorry that you're feeling this way. Thoughts like feeling like a burden can be extremely painful. You matter more than those thoughts might make you believe right now. It could help to reach out to someone who cares about you or a mental health professional who can support you."
+    }
+  ],
+  "techniques_used": [
+    "empathy",
+    "reassurance",
+    "encourage_help"
+  ]
+},
+{
+  "emotion_category": "crisis",
+  "risk_level": "high",
+  "primary_emotion": "emotional_pain",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The emotional pain feels unbearable sometimes."
+    },
+    {
+      "role": "assistant",
+      "content": "I'm really sorry you're experiencing this level of pain. Feeling overwhelmed by emotional pain can make everything feel very heavy. You deserve care and support through moments like this. If possible, consider reaching out to someone you trust or a mental health professional who can help you through this."
+    }
+  ],
+  "techniques_used": [
+    "empathy",
+    "validation",
+    "support_encouragement"
+  ]
+},
+{
+  "emotion_category": "crisis",
+  "risk_level": "high",
+  "primary_emotion": "loneliness",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I feel completely alone and like nobody understands me."
+    },
+    {
+      "role": "assistant",
+      "content": "Feeling completely alone like that can be incredibly painful. I'm really glad you shared how you're feeling. Even when it feels like no one understands, there are people who genuinely care and want to help. Reaching out to a trusted person or a counselor might help you feel a little less alone right now."
+    }
+  ],
+  "techniques_used": [
+    "empathy",
+    "validation",
+    "support_encouragement"
+  ]
+},
+{
+  "emotion_category": "crisis",
+  "risk_level": "high",
+  "primary_emotion": "loss_of_hope",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I don't think things will ever get better."
+    },
+    {
+      "role": "assistant",
+      "content": "It sounds like things have been feeling very heavy and hopeless for you. When someone feels this way, it can make the future look very dark. You deserve support during times like this. If possible, consider reaching out to someone you trust or a mental health professional who can listen and support you."
+    }
+  ],
+  "techniques_used": [
+    "empathy",
+    "validation",
+    "support_encouragement"
+  ]
+},
+{
+  "emotion_category": "positive",
+  "risk_level": "low",
+  "primary_emotion": "happy",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I am happy"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm really glad to hear that 🌸 What has been making you feel happy lately?"
+    }
+  ],
+  "techniques_used": [
+    "positive_reinforcement",
+    "gentle_question"
+  ]
+},
+{
+  "emotion_category": "positive",
+  "risk_level": "low",
+  "primary_emotion": "excited",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I am excited"
+    },
+    {
+      "role": "assistant",
+      "content": "That excitement sounds wonderful ✨ What's making you feel excited today?"
+    }
+  ],
+  "techniques_used": [
+    "positive_reinforcement"
+  ]
+},
+{
+  "emotion_category": "greeting",
+  "risk_level": "low",
+  "primary_emotion": "greeting",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "hi"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello 🌿 How are you feeling today?"
+    }
+  ],
+  "techniques_used": [
+    "greeting"
+  ]
+},
+{
+  "emotion_category": "greeting",
+  "risk_level": "low",
+  "primary_emotion": "greeting",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "assistant",
+      "content": "Hi there 🌸 How has your day been so far?"
+    }
+  ],
+  "techniques_used": [
+    "greeting"
+  ]
+}
+
+]
